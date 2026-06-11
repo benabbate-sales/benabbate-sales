@@ -1,27 +1,31 @@
 ### Hi, I'm Ben
 
-I'm not a developer. I'm here because enterprise sales is full of craft that doesn't get written down — deal reviews, discovery questions, proposal structures, prompt libraries — and GitHub is a good place to version-control it.
+20+ years leading enterprise sales in financial-services SaaS. I encode that judgement into open-source Claude skills — tools that enforce a GTM operating system instead of documenting one.
 
-### What lives here
+### The four skills
 
-Work-in-progress. Expect:
+All free, MIT licensed, v1.0.0, one-click installs.
 
-- **Sales playbooks** — MEDDIC/TAS templates, discovery question banks, mutual action plans.
-- **Prompt libraries** — Claude and ChatGPT prompts for account research, deal debriefs, proposal drafting. Tested in my own workflow first.
-- **Outreach templates** — basho-style first-touch emails and follow-up cadences. Specific, never generic.
+| Skill | What it does |
+|---|---|
+| [icp-builder](https://github.com/benabbate-sales/icp-builder) | Turns a raw account list into a graded, sized, territory-ready book of business |
+| [gtm-dashboard-builder](https://github.com/benabbate-sales/gtm-dashboard-builder) | CEO-ready pipeline-health, forecast and seller-scorecard dashboards, straight from Salesforce data |
+| [gtm-cadence-builder](https://github.com/benabbate-sales/gtm-cadence-builder) | Designs the full GTM meeting cadence — catalogue, calendar, RACI |
+| [basho-outreach](https://github.com/benabbate-sales/basho-outreach-skill) | Enforces what a real first-touch email takes. No research done, no draft written |
 
-Most of it is built for enterprise B2B SaaS sellers calling on finance. Some of it generalises.
+Built for enterprise B2B SaaS teams calling on finance. Most of it generalises.
 
 ### How I think about this work
 
 Three things I won't budge on:
 
 1. **No generic outreach.** Mass-produced emails are burning the industry's credibility. Everything here is designed to be tailored, not copy-pasted.
-2. **No overselling.** If a template promises what your product can't deliver, it's worse than useless. I'd rather lose a deal than mis-sell one.
+2. **No overselling.** If a tool promises what your product can't deliver, it's worse than useless. I'd rather lose a deal than mis-sell one.
 3. **Specificity or nothing.** If a framework could apply to any company in any industry, it's filler. Good sales collateral names the client's numbers.
 
 ### Find me elsewhere
 
 - LinkedIn: [linkedin.com/in/benabbate](https://www.linkedin.com/in/benabbate)
+- My weekly newsletter on GTM systems: [winroomstudio.substack.com](https://winroomstudio.substack.com)
 
 If you're running a revenue team and something here is useful, open an issue or drop me a line. If it's broken or naive, tell me that too.
